@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.3.0",
-    "generatedAt": "2026-12-01T03:05:07.497586280Z",
+    "version": "1.4.0",
+    "generatedAt": "2026-12-01T03:07:07.992115259Z",
     "templateType": "trip_l",
     "propertyId": "01a1ee88-55ec-7d96-94b6-68a929bcd9c9",
     "homepageId": "01a22f82-279a-7fdb-b1d4-2d87dcc1b644"
@@ -1541,9 +1541,17 @@
                       "blockId": "86688e84-aa44-4d61-a23f-176433e13e81"
                     },
                     {
+                      "id": "01a22f91-e9db-736b-8d3b-adffbed77cbc",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a22f82-279a-7fdb-b1d4-2d87dcc1b644/main_about/1796094421110-q9luskotzi.jpg",
+                      "sortOrder": 5,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "86688e84-aa44-4d61-a23f-176433e13e81"
+                    },
+                    {
                       "id": "01a22f8f-94a5-7a62-8739-34270e9912a8",
                       "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a22f82-279a-7fdb-b1d4-2d87dcc1b644/main_about/1796094268257-n5n3s3gu35.jpg",
-                      "sortOrder": 5,
+                      "sortOrder": 6,
                       "description": "",
                       "isSelected": true,
                       "blockId": "86688e84-aa44-4d61-a23f-176433e13e81"
@@ -1551,7 +1559,7 @@
                     {
                       "id": "01a22f8f-9500-74a7-b115-e323a186dff4",
                       "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a22f82-279a-7fdb-b1d4-2d87dcc1b644/main_about/1796094268224-qyklmpn6eb.jpg",
-                      "sortOrder": 6,
+                      "sortOrder": 7,
                       "description": "",
                       "isSelected": true,
                       "blockId": "86688e84-aa44-4d61-a23f-176433e13e81"
@@ -1559,7 +1567,7 @@
                     {
                       "id": "01a22f8f-9484-7189-af0a-d968eca209a8",
                       "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a22f82-279a-7fdb-b1d4-2d87dcc1b644/main_about/1796094268227-hgon0i40vi.jpg",
-                      "sortOrder": 7,
+                      "sortOrder": 8,
                       "description": "",
                       "isSelected": true,
                       "blockId": "86688e84-aa44-4d61-a23f-176433e13e81"
@@ -1567,7 +1575,7 @@
                     {
                       "id": "01a22f8f-94be-770d-834e-0e35099e3a30",
                       "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a22f82-279a-7fdb-b1d4-2d87dcc1b644/main_about/1796094268225-8kixwfywby.jpg",
-                      "sortOrder": 8,
+                      "sortOrder": 9,
                       "description": "",
                       "isSelected": true,
                       "blockId": "86688e84-aa44-4d61-a23f-176433e13e81"
@@ -1575,7 +1583,7 @@
                     {
                       "id": "01a22f8f-946c-7e9f-bc99-4312350483c1",
                       "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a22f82-279a-7fdb-b1d4-2d87dcc1b644/main_about/1796094268256-v3x7ij2bjg.jpg",
-                      "sortOrder": 9,
+                      "sortOrder": 10,
                       "description": "",
                       "isSelected": true,
                       "blockId": "86688e84-aa44-4d61-a23f-176433e13e81"
@@ -1583,7 +1591,7 @@
                     {
                       "id": "01a22f8f-9575-7e11-b6c2-c2f88066b409",
                       "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a22f82-279a-7fdb-b1d4-2d87dcc1b644/main_about/1796094268226-9dgwlzg87l.jpg",
-                      "sortOrder": 10,
+                      "sortOrder": 11,
                       "description": "",
                       "isSelected": true,
                       "blockId": "86688e84-aa44-4d61-a23f-176433e13e81"
