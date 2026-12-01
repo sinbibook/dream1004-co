@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.21.0",
-    "generatedAt": "2026-12-01T03:51:12.975127365Z",
+    "version": "1.22.0",
+    "generatedAt": "2026-12-01T03:52:08.823985362Z",
     "templateType": "trip_l",
     "propertyId": "01a1ee88-55ec-7d96-94b6-68a929bcd9c9",
     "homepageId": "01a22f82-279a-7fdb-b1d4-2d87dcc1b644"
@@ -1532,7 +1532,7 @@
               },
               "about": [
                 {
-                  "title": "노을이 번지는 바다 곁 휴식",
+                  "title": "바다를 곁에 두고 보내는 하루",
                   "images": [
                     {
                       "id": "01a22f8f-949d-7877-aeae-5a5660fb5bd2",
