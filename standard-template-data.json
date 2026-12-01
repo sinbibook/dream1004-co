@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.22.0",
-    "generatedAt": "2026-12-01T03:52:08.823985362Z",
+    "version": "1.23.0",
+    "generatedAt": "2026-12-01T05:11:25.489545812Z",
     "templateType": "trip_l",
     "propertyId": "01a1ee88-55ec-7d96-94b6-68a929bcd9c9",
     "homepageId": "01a22f82-279a-7fdb-b1d4-2d87dcc1b644"
@@ -1227,7 +1227,7 @@
       "title": "",
       "description": "",
       "keywords": "",
-      "naverSiteVerification": "",
+      "naverSiteVerification": "376858e1686e164d19e8f65137301c4b5983ca9a",
       "googleSiteVerification": ""
     },
     "socialLinks": {
