@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.17.0",
-    "generatedAt": "2026-12-01T03:38:47.426257458Z",
+    "version": "1.18.0",
+    "generatedAt": "2026-12-01T03:42:59.699253939Z",
     "templateType": "trip_l",
     "propertyId": "01a1ee88-55ec-7d96-94b6-68a929bcd9c9",
     "homepageId": "01a22f82-279a-7fdb-b1d4-2d87dcc1b644"
@@ -1242,7 +1242,7 @@
           "sections": [
             {
               "hero": {
-                "title": "",
+                "title": "바다가 밝아오고, 저무는 사이",
                 "images": [
                   {
                     "id": "01a22f84-a4e2-7b14-b0a4-d9060b92a213",
