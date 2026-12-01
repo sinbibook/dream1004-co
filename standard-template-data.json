@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.13.0",
-    "generatedAt": "2026-12-01T03:32:56.838684270Z",
+    "version": "1.14.0",
+    "generatedAt": "2026-12-01T03:35:22.935860040Z",
     "templateType": "trip_l",
     "propertyId": "01a1ee88-55ec-7d96-94b6-68a929bcd9c9",
     "homepageId": "01a22f82-279a-7fdb-b1d4-2d87dcc1b644"
@@ -1745,7 +1745,7 @@
         },
         "color": {
           "primary": "#FFFFFF",
-          "secondary": "#133D44"
+          "secondary": "#224149"
         }
       },
       "property": {
