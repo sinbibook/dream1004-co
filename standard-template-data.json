@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.8.0",
-    "generatedAt": "2026-12-01T03:13:41.058119203Z",
+    "version": "1.9.0",
+    "generatedAt": "2026-12-01T03:15:19.605359252Z",
     "templateType": "trip_l",
     "propertyId": "01a1ee88-55ec-7d96-94b6-68a929bcd9c9",
     "homepageId": "01a22f82-279a-7fdb-b1d4-2d87dcc1b644"
@@ -1352,7 +1352,7 @@
                 "description": ""
               },
               "gallery": {
-                "title": "특별한 공간",
+                "title": "준비된 특별함",
                 "images": [ ],
                 "videos": [ ],
                 "mediaType": "image",
